@@ -1,0 +1,33 @@
+{
+ "n": 3215,
+ "name": "Weaving Project Planner",
+ "function": "plans how much wool yarn a weaving project needs, with waste allowance and cost",
+ "palette": "#a78bfa",
+ "layout": "orbit",
+ "port": 32150,
+ "defaults": [
+  12.0,
+  42.0,
+  10.0,
+  18.0
+ ],
+ "result": [
+  5.0,
+  90.0,
+  504.0,
+  18.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of wool yarn"
+ ],
+ "outputs": [
+  "skeins to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"18\" width=\"76\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\"/><path d=\"M40 18 V102 M60 18 V102 M80 18 V102 M22 45 H98 M22 72 H98\" stroke=\"#a78bfa\" stroke-width=\"4\"/></svg>"
+}
