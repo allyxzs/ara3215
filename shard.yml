@@ -1,0 +1,10 @@
+name: ara3215
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Weaving Project Planner — plans how much wool yarn a weaving project needs, with waste allowance and cost (ARA 3215, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3215:
+    main: src/main.cr
